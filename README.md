@@ -1,3 +1,5 @@
+![Vibe Coding Workflows Banner](assets/banner.png)
+
 # 🎯 Vibe Coding Workflows
 
 **Structured AI coding workflows for Antigravity & Cursor**
